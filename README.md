@@ -10,6 +10,20 @@ gaji pokok, riwayat jabatan dan gaji yang tidak pernah hilang, pengajuan
 cuti dengan kuota tahunan 12 hari yang ditegakkan server, persetujuan cuti
 oleh HRD, dan audit log untuk semua aksi penting.
 
+## Screenshot
+
+**Halaman login**
+
+![Halaman login](docs/screenshots/login.png)
+
+**Dashboard HRD dan antrian persetujuan cuti**
+
+![Dashboard HRD dan antrian persetujuan cuti](docs/screenshots/dashboard.png)
+
+**Daftar pegawai dengan jabatan, departemen, dan status**
+
+![Daftar pegawai dengan jabatan, departemen, dan status](docs/screenshots/pegawai.png)
+
 ## Cara Menjalankan
 
 Tanpa instal apa pun — cukup Python 3.12:
